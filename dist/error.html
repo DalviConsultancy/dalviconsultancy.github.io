@@ -1,77 +1,105 @@
-<!DOCTYPE html><html class="dark overflow-x-hidden" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
-        html,
-        body {
-            background-color: #030712;
-            margin: 0;
-            padding: 0;
-            font-family: 'Inter', sans-serif;
-            color: white;
-            height: 100%;
-            overflow: hidden;
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Something went wrong | Dalvi Consultancy</title><meta name="robots" content="noindex"><link rel="icon" href="/logo.svg" type="image/svg+xml"><style>
+        @font-face {
+            font-family: 'Archivo';
+            font-style: normal;
+            font-weight: 300 900;
+            font-display: swap;
+            src: url(/assets/fonts/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2) format('woff2');
+        }
+        @font-face {
+            font-family: 'Space Grotesk';
+            font-style: normal;
+            font-weight: 300 700;
+            font-display: swap;
+            src: url(/assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2) format('woff2');
         }
 
-        .error-container {
+        :root {
+            --paper: #fafbfc;
+            --ink: #141c28;
+            --ink-soft: #565f6e;
+            --rule: #dfe3e8;
+            --cobalt: #2547d0;
+            --cobalt-deep: #1c37ab;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Archivo', system-ui, sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            min-height: 100dvh;
             display: flex;
             flex-direction: column;
-            align-items: center;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        ::selection { background: var(--cobalt); color: #fff; }
+
+        .frame {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
             justify-content: center;
-            height: 100vh;
-            text-align: center;
-            background: radial-gradient(circle at center, rgba(239, 68, 68, 0.1) 0%, transparent 70%);
-            position: relative;
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
         }
 
-        .error-code {
-            font-size: 8rem;
-            font-weight: 900;
-            background: linear-gradient(to right, #EF4444, #F87171);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin: 0;
+        .meta-row {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--rule);
+            padding-bottom: 0.75rem;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.8125rem;
+            color: var(--ink-soft);
+        }
+
+        h1 {
+            font-size: clamp(3rem, 10vw, 7rem);
+            font-weight: 700;
+            letter-spacing: -0.04em;
             line-height: 1;
-            filter: drop-shadow(0 0 30px rgba(239, 68, 68, 0.2));
+            margin-top: 2.5rem;
         }
 
-        .error-title {
-            font-size: 2rem;
-            font-weight: 700;
-            margin: 1rem 0;
-            color: #F8FAFC;
+        h2 {
+            font-size: clamp(1.25rem, 3vw, 1.75rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-top: 1.25rem;
         }
 
-        .error-message {
-            font-size: 1.125rem;
-            color: #94A3B8;
-            max-width: 500px;
-            margin-bottom: 2.5rem;
+        p {
+            color: var(--ink-soft);
+            line-height: 1.6;
+            max-width: 52ch;
+            margin-top: 0.75rem;
         }
 
-        .home-button {
-            background: #1e293b;
-            color: white;
-            padding: 1rem 2.5rem;
-            border-radius: 9999px;
+        .actions { margin-top: 2.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.875rem 1.75rem;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 500;
+            font-size: 0.9375rem;
             text-decoration: none;
-            font-weight: 700;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            transition: background-color 0.15s cubic-bezier(0.23, 1, 0.32, 1),
+                        color 0.15s cubic-bezier(0.23, 1, 0.32, 1),
+                        transform 0.15s cubic-bezier(0.23, 1, 0.32, 1);
         }
+        .btn:active { transform: scale(0.98); }
+        .btn-primary { background: var(--cobalt); color: #fff; border: 1px solid var(--cobalt); }
+        .btn-primary:hover { background: var(--cobalt-deep); border-color: var(--cobalt-deep); }
+        .btn-outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+        .btn-outline:hover { background: var(--ink); color: var(--paper); }
 
-        .home-button:hover {
-            background: #334155;
-            transform: translateY(-2px);
-        }
-
-        .bg-grid {
-            position: absolute;
-            inset: 0;
-            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-            background-size: 40px 40px;
-            mask-image: radial-gradient(circle at center, black, transparent 80%);
-            z-index: -1;
-        }
-    </style><title>Error | Dalvi Consultancy</title><link rel="icon" href="logo.svg" type="image/png"></head><body><div class="error-container"><div class="bg-grid"></div><h1 class="error-code">Error</h1><h2 class="error-title">System Interruption</h2><p class="error-message">
-            We encountered an unexpected error while processing your request. Our engineers have been notified.
-        </p><a href="/" class="home-button">Return to Safety</a></div></body></html>
+        :focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+    </style></head><body><div class="frame"><div class="meta-row"><span>Dalvi Consultancy</span><span>Unexpected error</span></div><h1>Something went wrong.</h1><h2>The page couldn't load.</h2><p>Try refreshing — if it keeps happening, we'd like to know about it.</p><div class="actions"><a href="/" class="btn btn-primary">Back to homepage</a><a href="mailto:consultancy@dalvigroup.co.in" class="btn btn-outline">Tell us what broke</a></div></div></body></html>

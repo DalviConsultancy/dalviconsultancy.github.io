@@ -25,19 +25,26 @@ BASE_URL = 'https://consult.dalvigroup.co.in'
 
 # Build system exclusions
 EXCLUDE_DIRS = {
-    '.git', 'dist', 'node_modules', '.tmp', '.gemini', '__pycache__', 
-    '.vscode', '.idea', 'live', 'skill-assets'
+    '.git', 'dist', 'node_modules', '.tmp', '.gemini', '__pycache__',
+    '.vscode', '.idea', 'live', 'skill-assets',
+    '.agent', '.agents', '.claude', '.codex', '.impeccable',
+    'graphify-out', 'design-system', 'ui-ux-pro-max-skill',
 }
 
 # Source files to exclude from the production build
 EXCLUDE_FILES = {
-    '.gitignore', 'package-lock.json', 'README.md', 'requirements.txt', 
-    '.DS_Store', 'build.py', 'build_archive.py', 'package.json', 
-    'tailwind.config.js', 'task.md', 'AGENTS.md', 'SKILL.md', 
-    'DEPLOYMENT.md', 'analyze_report.py', 'apply_mobile_nav.py', 
+    '.gitignore', 'package-lock.json', 'README.md', 'requirements.txt',
+    '.DS_Store', 'build.py', 'build_archive.py', 'package.json',
+    'tailwind.config.js', 'task.md', 'AGENTS.md', 'SKILL.md',
+    'DEPLOYMENT.md', 'analyze_report.py', 'apply_mobile_nav.py',
     'apply_mobile_nav_v2.py', 'apply_project_styles.py', 'check_score.py',
-    'download_fonts.py', 'fix_hover_scale.py', 'update_corners.py'
+    'download_fonts.py', 'fix_hover_scale.py', 'update_corners.py',
+    '.env', 'input.css', 'projects_data.json', 'PRODUCT.md', 'DESIGN.md',
+    'skills-lock.json',
 }
+
+# Filename substrings to exclude (audit reports, local tooling artifacts)
+EXCLUDE_PATTERNS = ('.report.html', '.report.json')
 
 def minify_css(content):
     content = re.sub(r'/\*[\s\S]*?\*/', '', content)
@@ -82,6 +89,8 @@ def copy_files():
         for file in files:
             # Filter files
             if file in EXCLUDE_FILES or file.endswith('.py'):
+                continue
+            if any(p in file for p in EXCLUDE_PATTERNS):
                 continue
             
             src_file = os.path.join(root, file)

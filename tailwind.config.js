@@ -1,39 +1,44 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
     content: ["./*.{html,js}", "./projects/*.html"],
-    darkMode: "class",
     theme: {
         extend: {
             colors: {
-                primary:           "#0EA5E9",
-                "primary-dark":    "#0284C7",
-                "background-dark": "#030712",
-                "surface":         "rgba(255,255,255,0.03)",
+                paper:          "#fafbfc",
+                "paper-raised": "#ffffff",
+                ink:            "#141c28",
+                "ink-soft":     "#565f6e",
+                rule:           "#dfe3e8",
+                cobalt:         "#2547d0",
+                "cobalt-deep":  "#1c37ab",
+                "cobalt-ink":   "#1a2450",
             },
             fontFamily: {
-                display: ["Plus Jakarta Sans", "sans-serif"],
-                sans:    ["Inter", "sans-serif"],
+                sans:    ["Archivo", "system-ui", "sans-serif"],
+                grotesk: ["Space Grotesk", "monospace", "sans-serif"],
             },
             borderRadius: {
-                DEFAULT: "0.5rem",
-                sm:   "0.25rem",
-                md:   "0.375rem",
-                lg:   "0.5rem",
-                xl:   "0.75rem",
-                "2xl":"1rem",
-                "3xl":"1.5rem",
-                full: "9999px",
+                DEFAULT: "2px",
+                sm:  "2px",
+                md:  "4px",
+                lg:  "6px",
             },
             boxShadow: {
-                "glow-sm":  "0 0 15px rgba(14,165,233,0.15)",
-                "glow":     "0 0 30px rgba(14,165,233,0.20)",
-                "glow-lg":  "0 0 60px rgba(14,165,233,0.25)",
-                "card":     "0 4px 24px rgba(0,0,0,0.4)",
-                "card-hover":"0 20px 40px rgba(0,0,0,0.5)",
+                lift:  "0 2px 8px rgba(20, 28, 40, 0.06), 0 12px 32px rgba(20, 28, 40, 0.08)",
+                panel: "0 1px 3px rgba(20, 28, 40, 0.05), 0 16px 48px rgba(20, 28, 40, 0.10)",
             },
-            backgroundImage: {
-                "gradient-primary": "linear-gradient(135deg,#0EA5E9,#6366F1)",
-                "gradient-hero":    "radial-gradient(ellipse 80% 50% at 50% -20%,rgba(14,165,233,0.15),transparent)",
+            maxWidth: {
+                site: "1200px",
+            },
+            transitionTimingFunction: {
+                out:      "cubic-bezier(0.23, 1, 0.32, 1)",
+                "in-out": "cubic-bezier(0.77, 0, 0.175, 1)",
+            },
+            zIndex: {
+                nav: "40",
+                menu: "50",
+                palette: "60",
+                toast: "70",
             },
         },
     },

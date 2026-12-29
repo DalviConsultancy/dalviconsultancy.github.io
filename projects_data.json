@@ -1,0 +1,476 @@
+{
+  "berrybash": {
+    "name": "Berrybash",
+    "category": "Food & beverage",
+    "kind": "Client project",
+    "image": "berrybash.webp",
+    "related": [
+      "buoncibo",
+      "milletbee",
+      "boundlessgenerosity"
+    ],
+    "title": "Berrybash | Dessert Franchise Website | Dalvi Consultancy Client Project",
+    "description": "Berrybash is a fruit-based dessert franchise website built by Dalvi Consultancy. Features menu showcase, location finder, and franchise information.",
+    "keywords": "Berrybash, dessert franchise, fruit desserts, franchise website, Dalvi Consultancy",
+    "og_image": "https://consult.dalvigroup.co.in/logo.png",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"Berrybash\", \"description\": \"Fruit-based dessert franchise website with menu and location finder. Built by Dalvi Consultancy.\", \"image\": \"https://consult.dalvigroup.co.in/assets/berrybash.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\" } }"
+    ],
+    "tagline": "Fruit-based dessert franchise website with interactive menu, location finder, and franchise inquiry system.",
+    "about": [
+      "Berrybash's website showcases their refreshing fruit-based desserts with vibrant imagery and an easy-to-navigate menu. The platform also supports franchise inquiries for expansion.",
+      "Developed by Dalvi Consultancy with emphasis on visual appeal and user engagement. The design uses bright, appetizing colors that match the brand identity."
+    ],
+    "features": [
+      [
+        "Visual Menu",
+        "High-quality photos with nutritional information and customization options."
+      ],
+      [
+        "Location Finder",
+        "Map-based store locator with hours and contact for each outlet."
+      ],
+      [
+        "Franchise Portal",
+        "Inquiry forms for potential franchise partners with ROI information."
+      ],
+      [
+        "Social Integration",
+        "Instagram feed and social sharing for user-generated content."
+      ]
+    ],
+    "faq": [],
+    "live": null
+  },
+  "boundlessgenerosity": {
+    "name": "Boundless Generosity",
+    "category": "Non-profit",
+    "kind": "Client project",
+    "image": "boundlessgenerosity.webp",
+    "related": [
+      "playverse",
+      "buoncibo",
+      "milletbee"
+    ],
+    "title": "Boundless Generosity | Charity Donation Platform | Dalvi Consultancy Client Project",
+    "description": "Boundless Generosity is a charity and donation platform built by Dalvi Consultancy. Enables transparent giving, impact tracking, and cause discovery.",
+    "keywords": "Boundless Generosity, charity platform, donation website, non-profit, Dalvi Consultancy",
+    "og_image": "https://consult.dalvigroup.co.in/assets/boundlessgenerosity.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"Boundless Generosity\", \"description\": \"Charity and donation platform enabling transparent giving and impact tracking. Built by Dalvi Consultancy.\", \"image\": \"https://consult.dalvigroup.co.in/assets/boundlessgenerosity.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\" } }"
+    ],
+    "tagline": "Charity and donation platform enabling transparent giving, impact tracking, and cause discovery.",
+    "about": [
+      "Boundless Generosity connects donors with verified causes and charities. The platform emphasizes transparency, showing exactly how donations are used and the impact they create.",
+      "Developed by Dalvi Consultancy with a focus on trust and accountability. Every donation is tracked from contribution to impact, building confidence in the giving process."
+    ],
+    "features": [
+      [
+        "Cause Discovery",
+        "Browse and filter causes by category, location, and urgency."
+      ],
+      [
+        "Verified Charities",
+        "All organizations vetted for legitimacy and fund usage."
+      ],
+      [
+        "Impact Tracking",
+        "See exactly how your donation was used with photo updates."
+      ],
+      [
+        "Tax Receipts",
+        "Automated 80G receipts for Indian tax deductions."
+      ]
+    ],
+    "faq": [],
+    "live": null
+  },
+  "buoncibo": {
+    "name": "Buon Cibo",
+    "category": "Restaurant",
+    "kind": "Client project",
+    "image": "buoncibo.webp",
+    "related": [
+      "playverse",
+      "berrybash",
+      "milletbee"
+    ],
+    "title": "Buon Cibo | Italian Restaurant Website | Dalvi Consultancy Client Project",
+    "description": "Buon Cibo is an authentic Italian restaurant website built by Dalvi Consultancy. Features online menu, table reservations, and location information.",
+    "keywords": "Buon Cibo, Italian restaurant, restaurant website, Dalvi Consultancy, food website",
+    "og_image": "https://consult.dalvigroup.co.in/assets/buoncibo.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"Buon Cibo\", \"description\": \"Authentic Italian restaurant website with online menu, reservations, and location. Built by Dalvi Consultancy.\", \"image\": \"https://consult.dalvigroup.co.in/assets/buoncibo.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\", \"url\": \"https://consult.dalvigroup.co.in\" } }"
+    ],
+    "tagline": "Authentic Italian dining experience website with online menu, table reservations, and location information.",
+    "about": [
+      "Buon Cibo's website captures the warmth and authenticity of Italian cuisine. Visitors can browse the full menu with rich photography, make table reservations, and find directions to the restaurant.",
+      "Built by Dalvi Consultancy with a focus on appetite appeal and conversion. The design pairs high-quality food photography with a reservation flow that converts."
+    ],
+    "features": [
+      [
+        "Interactive Menu",
+        "Categorized menu with descriptions, prices, and appetizing photos."
+      ],
+      [
+        "Online Reservations",
+        "Book tables directly with date, time, and party size selection."
+      ],
+      [
+        "Location & Hours",
+        "Embedded maps and operating hours with special holiday schedules."
+      ],
+      [
+        "Direct Contact",
+        "Click-to-call buttons and contact form for inquiries."
+      ]
+    ],
+    "faq": [],
+    "live": null
+  },
+  "dirtshack": {
+    "name": "Dirt Shack",
+    "category": "E-commerce",
+    "kind": "Client project",
+    "image": "dirtshack.webp",
+    "related": [
+      "rtobuddy",
+      "smpg",
+      "vptc"
+    ],
+    "title": "Dirt Shack | Off-road Gear E-commerce | Dalvi Consultancy",
+    "description": "Dirt Shack is a premium e-commerce platform for off-road gear and accessories. Full inventory management, checkout, and order tracking built by Dalvi Consultancy.",
+    "keywords": "Dirt Shack, off-road gear, e-commerce, adventure accessories, Dalvi Consultancy",
+    "og_image": "https://consult.dalvigroup.co.in/assets/dirtshack.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"Dirt Shack\", \"description\": \"Premium e-commerce platform for off-road gear and accessories. Full inventory management, checkout, and order tracking.\", \"image\": \"https://consult.dalvigroup.co.in/assets/dirtshack.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\", \"url\": \"https://consult.dalvigroup.co.in\" } }",
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"What is Dirt Shack?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Dirt Shack is an e-commerce platform for premium off-road gear and adventure accessories, built by Dalvi Consultancy.\" } }, { \"@type\": \"Question\", \"name\": \"What features does Dirt Shack have?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Dirt Shack includes product catalog, inventory management, secure checkout, order tracking, and customer accounts.\" } } ] }"
+    ],
+    "tagline": "Premium off-road gear and accessories e-commerce platform with full inventory management, secure checkout, and order tracking.",
+    "about": [
+      "Dirt Shack is a full-featured e-commerce platform designed for adventure enthusiasts. The store showcases premium off-road gear, camping equipment, and outdoor accessories with a premium shopping experience.",
+      "Built by Dalvi Consultancy to demonstrate our e-commerce development capabilities, Dirt Shack features modern checkout flows, inventory sync, and customer account management."
+    ],
+    "features": [
+      [
+        "Inventory Management",
+        "Real-time stock tracking with automated low-stock alerts."
+      ],
+      [
+        "Secure Checkout",
+        "Multiple payment options including UPI, cards, and net banking."
+      ],
+      [
+        "Order Tracking",
+        "Real-time tracking from dispatch to delivery with notifications."
+      ],
+      [
+        "Customer Accounts",
+        "User profiles with order history, wishlists, and saved addresses."
+      ]
+    ],
+    "faq": [
+      [
+        "What is Dirt Shack?",
+        "Dirt Shack is an e-commerce platform for premium off-road gear and adventure accessories, built by Dalvi Consultancy."
+      ],
+      [
+        "What features does Dirt Shack have?",
+        "Dirt Shack includes product catalog, inventory management, secure checkout, order tracking, and customer accounts."
+      ]
+    ],
+    "live": null
+  },
+  "foodlebe": {
+    "name": "Foodle Be",
+    "category": "Food delivery",
+    "kind": "Client project",
+    "image": null,
+    "related": [
+      "buoncibo",
+      "berrybash",
+      "milletbee"
+    ],
+    "title": "Foodle Be | Food Delivery Platform | Dalvi Consultancy",
+    "description": "Foodle Be is a comprehensive food delivery and restaurant management platform built by Dalvi Consultancy. Features real-time tracking, seamless payments, and an intuitive dashboard.",
+    "keywords": "Foodle Be, food delivery platform, restaurant management, Dalvi Consultancy",
+    "og_image": "https://consult.dalvigroup.co.in/logo.png",
+    "jsonld": [
+      "{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"WebSite\",\n    \"name\": \"Foodle Be\",\n    \"description\": \"Comprehensive food delivery and restaurant management platform. Built by Dalvi Consultancy.\",\n    \"image\": \"https://consult.dalvigroup.co.in/Logo.png\",\n    \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\" }\n  }"
+    ],
+    "tagline": "Comprehensive food delivery and restaurant management platform with real-time tracking and integrated payments.",
+    "about": [
+      "Foodle Be is a food delivery platform that connects customers with their favourite local restaurants. It emphasizes real-time visibility and an ordering experience that holds up from browse to delivery.",
+      "Developed by Dalvi Consultancy with a focus on restaurant operational efficiency. The management dashboard gives restaurant owners full control over menus, orders, and analytics in one place."
+    ],
+    "features": [
+      [
+        "Real-Time Tracking",
+        "Live order tracking from kitchen to doorstep with estimated delivery windows."
+      ],
+      [
+        "Multiple Payments",
+        "UPI, cards, wallets and cash on delivery — all in one integrated checkout."
+      ],
+      [
+        "Restaurant Dashboard",
+        "Full management console for menus, orders, delivery zones, and revenue analytics."
+      ],
+      [
+        "Reviews & Ratings",
+        "Verified post-delivery reviews to build trust and improve restaurant quality."
+      ]
+    ],
+    "faq": [],
+    "live": "https://client.dalvigroup.co.in/foodlebe"
+  },
+  "milletbee": {
+    "name": "Millet Bee",
+    "category": "D2C e-commerce",
+    "kind": "Client project",
+    "image": "milletbee.webp",
+    "related": [
+      "playverse",
+      "buoncibo",
+      "boundlessgenerosity"
+    ],
+    "title": "Millet Bee | Organic Millet E-commerce | Dalvi Consultancy Client Project",
+    "description": "Millet Bee is an organic millet products e-commerce store built by Dalvi Consultancy. Full product catalog, shopping cart, and checkout experience.",
+    "keywords": "Millet Bee, organic millet, health food e-commerce, Dalvi Consultancy, organic products",
+    "og_image": "https://consult.dalvigroup.co.in/assets/milletbee.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"Millet Bee\", \"description\": \"Organic millet products e-commerce store with product catalog and checkout. Built by Dalvi Consultancy.\", \"image\": \"https://consult.dalvigroup.co.in/assets/milletbee.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\" } }"
+    ],
+    "tagline": "Organic millet products e-commerce store with full catalog, shopping cart, and fast checkout.",
+    "about": [
+      "Millet Bee caters to health-conscious consumers with a range of organic millet-based products. The e-commerce platform features detailed product descriptions, nutritional information, and secure payment processing.",
+      "Built by Dalvi Consultancy with a focus on trust and conversion. The clean, organic aesthetic reinforces the brand's commitment to natural, wholesome products."
+    ],
+    "features": [
+      [
+        "Product Catalog",
+        "Organized by millet type with filters for dietary preferences."
+      ],
+      [
+        "Smart Cart",
+        "Persistent cart with quantity updates and coupon support."
+      ],
+      [
+        "Organic Certifications",
+        "Trust badges and certification logos displayed prominently."
+      ],
+      [
+        "Order Tracking",
+        "Real-time shipping updates from dispatch to delivery."
+      ]
+    ],
+    "faq": [],
+    "live": null
+  },
+  "playverse": {
+    "name": "Playverse",
+    "category": "Gaming community",
+    "kind": "Client project",
+    "image": "playverse.webp",
+    "related": [
+      "buoncibo",
+      "berrybash",
+      "boundlessgenerosity"
+    ],
+    "title": "Playverse | Gaming Community Platform | Dalvi Consultancy Client Project",
+    "description": "Playverse is a gaming community and esports events platform built by Dalvi Consultancy. Features tournament hosting, team management, and community engagement tools.",
+    "keywords": "Playverse, gaming platform, esports, tournament platform, Dalvi Consultancy, gaming community",
+    "og_image": "https://consult.dalvigroup.co.in/assets/playverse.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"Playverse\", \"description\": \"Gaming community and esports events platform for tournaments and casual gaming meetups. Built by Dalvi Consultancy.\", \"image\": \"https://consult.dalvigroup.co.in/assets/playverse.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\", \"url\": \"https://consult.dalvigroup.co.in\" } }"
+    ],
+    "tagline": "Gaming community and esports events platform for tournaments, team management, and casual gaming meetups.",
+    "about": [
+      "Playverse brings gamers together through tournaments, team formation, and community events. The platform supports multiple game titles with bracket management, live streaming integration, and prize distribution.",
+      "Developed by Dalvi Consultancy for a gaming startup, Playverse demonstrates our expertise in building high-engagement community platforms."
+    ],
+    "features": [
+      [
+        "Tournament Hosting",
+        "Create and manage brackets for any game title with automated seeding."
+      ],
+      [
+        "Team Management",
+        "Form teams, manage rosters, and track match history."
+      ],
+      [
+        "Streaming Integration",
+        "Connect Twitch and YouTube streams directly to events."
+      ],
+      [
+        "Prize Distribution",
+        "Automated prize pools and winner payouts."
+      ]
+    ],
+    "faq": [],
+    "live": null
+  },
+  "rtobuddy": {
+    "name": "RTO Buddy",
+    "category": "SaaS platform",
+    "kind": "In-house product",
+    "image": "rtobuddy.webp",
+    "related": [
+      "smpg",
+      "vptc",
+      "dirtshack"
+    ],
+    "title": "RTO Buddy | Vehicle Registration SaaS Platform | Dalvi Consultancy",
+    "description": "RTO Buddy is a SaaS platform for RTO agents. Digitizes vehicle registration compliance, automates form filling, tracks applications in real-time, and manages documentation.",
+    "keywords": "RTO Buddy, RTO management software, vehicle registration software, RTO agent tool, Dalvi Consultancy, SaaS Pune",
+    "og_image": "https://consult.dalvigroup.co.in/assets/rtobuddy.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"RTO Buddy\", \"applicationCategory\": \"BusinessApplication\", \"operatingSystem\": \"Web\", \"description\": \"Comprehensive RTO management SaaS platform for vehicle registration agents. Digitizes compliance workflows, automates form filling, provides real-time application tracking.\", \"url\": \"https://rtobuddy.dalvigroup.co.in\", \"image\": \"https://consult.dalvigroup.co.in/assets/rtobuddy.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\", \"url\": \"https://consult.dalvigroup.co.in\" }, \"offers\": { \"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"INR\", \"availability\": \"https://schema.org/InStock\" } }",
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"What is RTO Buddy?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"RTO Buddy is a SaaS platform designed for RTO agents to digitize vehicle registration workflows, automate form filling, and track application status in real-time.\" } }, { \"@type\": \"Question\", \"name\": \"Who built RTO Buddy?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"RTO Buddy was built by Dalvi Consultancy, a Pune-based digital agency specializing in custom software development and web applications.\" } }, { \"@type\": \"Question\", \"name\": \"How much does RTO Buddy cost?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"RTO Buddy offers a free tier for individual agents. Contact Dalvi Consultancy for enterprise pricing and custom deployments.\" } } ] }"
+    ],
+    "tagline": "Comprehensive vehicle registration management SaaS for RTO agents. Digitize compliance, automate forms, and track applications in real-time.",
+    "about": [
+      "RTO Buddy replaces the paper-heavy RTO experience with digital compliance and documentation workflows. From vehicle registration to license renewals, the platform offers a transparent, automated interface that reduces processing time and eliminates manual errors.",
+      "Built by Dalvi Consultancy's engineering team in Pune, RTO Buddy serves as the comprehensive digital assistant for agents and vehicle owners navigating transport bureaucracy."
+    ],
+    "features": [
+      [
+        "Automated Form Filling",
+        "Pre-populate RTO forms with vehicle data. Reduce manual entry errors and save hours of paperwork."
+      ],
+      [
+        "Real-time Status Tracking",
+        "Track every application from submission to approval. Get instant notifications on status changes."
+      ],
+      [
+        "Document Management",
+        "Upload, organize, and retrieve documents securely. All files encrypted and accessible anytime."
+      ],
+      [
+        "Multi-agent Dashboard",
+        "Role-based access for teams. Manage multiple agents with granular permissions and audit logs."
+      ]
+    ],
+    "faq": [
+      [
+        "What is RTO Buddy?",
+        "RTO Buddy is a SaaS platform designed for RTO agents to digitize vehicle registration workflows, automate form filling, and track application status in real-time."
+      ],
+      [
+        "Who built RTO Buddy?",
+        "RTO Buddy was built by Dalvi Consultancy, a Pune-based digital agency specializing in custom software development and web applications."
+      ],
+      [
+        "How much does RTO Buddy cost?",
+        "RTO Buddy offers a free tier for individual agents. Contact Dalvi Consultancy for enterprise pricing and custom deployments."
+      ]
+    ],
+    "live": "https://rtobuddy.dalvigroup.co.in"
+  },
+  "smpg": {
+    "name": "SMPG",
+    "category": "Browser tool",
+    "kind": "In-house product",
+    "image": "smpg.webp",
+    "related": [
+      "rtobuddy",
+      "vptc",
+      "dirtshack"
+    ],
+    "title": "SMPG | Social Media Post Generator Tool | Dalvi Consultancy",
+    "description": "SMPG is a browser-based Social Media Post Generator. Create branded posts with custom backgrounds, text overlays, and profile integration—all processed client-side.",
+    "keywords": "SMPG, Social Media Post Generator, content creator tool, branded posts, Dalvi Consultancy",
+    "og_image": "https://consult.dalvigroup.co.in/assets/smpg.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"SMPG - Social Media Post Generator\", \"applicationCategory\": \"DesignApplication\", \"operatingSystem\": \"Web\", \"description\": \"Browser-based Social Media Post Generator. Create branded posts with custom backgrounds, text overlays, and profile integration—processed entirely client-side.\", \"url\": \"https://smpg.dalvigroup.co.in\", \"image\": \"https://consult.dalvigroup.co.in/assets/smpg.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\", \"url\": \"https://consult.dalvigroup.co.in\" }, \"offers\": { \"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"INR\" } }",
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"What is SMPG?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"SMPG is a free browser-based tool for creating branded social media posts with custom backgrounds, text overlays, and profile badges.\" } }, { \"@type\": \"Question\", \"name\": \"Is SMPG free to use?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Yes, SMPG is completely free. All processing happens in your browser—no uploads, no server costs, no watermarks.\" } } ] }"
+    ],
+    "tagline": "Social Media Post Generator — create branded posts with custom backgrounds, text overlays, and profile integration. 100% client-side processing.",
+    "about": [
+      "SMPG eliminates the need for heavy design tools. Create professional social media graphics directly in your browser with dynamic backgrounds, verification badges, and custom color palettes.",
+      "Built by Dalvi Consultancy for content creators, marketers, and businesses who need quick, on-brand visuals without the learning curve."
+    ],
+    "features": [
+      [
+        "Dynamic Backgrounds",
+        "Solid colors, gradients, or custom images. Preset palettes included."
+      ],
+      [
+        "Verification Badges",
+        "Add blue or gold verification badges to enhance credibility."
+      ],
+      [
+        "100% Client-Side",
+        "No uploads. No server processing. Your data stays private."
+      ],
+      [
+        "Export to PNG/JPEG",
+        "Download high-quality images ready for any platform."
+      ]
+    ],
+    "faq": [
+      [
+        "What is SMPG?",
+        "SMPG is a free browser-based tool for creating branded social media posts with custom backgrounds, text overlays, and profile badges."
+      ],
+      [
+        "Is SMPG free to use?",
+        "Yes, SMPG is completely free. All processing happens in your browser — no uploads, no server costs, no watermarks."
+      ]
+    ],
+    "live": "https://smpg.dalvigroup.co.in"
+  },
+  "vptc": {
+    "name": "VPTC",
+    "category": "Transit ticketing",
+    "kind": "In-house product",
+    "image": "vptc.webp",
+    "related": [
+      "rtobuddy",
+      "smpg",
+      "dirtshack"
+    ],
+    "title": "VPTC | Virtual Public Transport Card System | Dalvi Consultancy",
+    "description": "VPTC is a Virtual Public Transport Card system. QR-based digital ticketing replacing physical smart cards with mobile passes and UPI top-up.",
+    "keywords": "VPTC, Virtual Transport Card, digital ticketing, public transport app, Dalvi Consultancy, QR ticketing",
+    "og_image": "https://consult.dalvigroup.co.in/assets/vptc.webp",
+    "jsonld": [
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"VPTC - Virtual Public Transport Card\", \"applicationCategory\": \"TravelApplication\", \"operatingSystem\": \"Web, Mobile\", \"description\": \"Virtual Public Transport Card system. QR-based digital ticketing replacing physical smart cards with mobile passes and UPI top-up.\", \"image\": \"https://consult.dalvigroup.co.in/assets/vptc.webp\", \"author\": { \"@type\": \"Organization\", \"name\": \"Dalvi Consultancy\", \"url\": \"https://consult.dalvigroup.co.in\" }, \"offers\": { \"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"INR\" } }",
+      "{ \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"What is VPTC?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"VPTC is a Virtual Public Transport Card—a digital ticketing system that replaces physical smart cards with QR-based mobile passes.\" } }, { \"@type\": \"Question\", \"name\": \"How does VPTC work?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Users generate QR codes on their mobile device, scan at entry/exit points, and top up balance via UPI or cards. Trip history is tracked automatically.\" } } ] }"
+    ],
+    "tagline": "Virtual Public Transport Card — QR-based digital ticketing replacing physical smart cards with mobile passes and UPI top-up.",
+    "about": [
+      "VPTC modernizes public transportation by eliminating the need for physical smart cards. Commuters generate QR codes on their smartphones, scan at entry/exit gates, and pay via UPI or linked cards.",
+      "Developed by Dalvi Consultancy as a proof-of-concept for smart city initiatives, VPTC demonstrates how transit systems can go fully digital."
+    ],
+    "features": [
+      [
+        "QR-Based Ticketing",
+        "Generate unique QR codes on your phone. Scan at entry and exit points."
+      ],
+      [
+        "UPI Top-Up",
+        "Add balance instantly using UPI, credit/debit cards, or net banking."
+      ],
+      [
+        "Trip History",
+        "Track all journeys with timestamps, routes, and fare breakdowns."
+      ],
+      [
+        "Mobile-First Design",
+        "Responsive interface optimized for quick access on any device."
+      ]
+    ],
+    "faq": [
+      [
+        "What is VPTC?",
+        "VPTC is a Virtual Public Transport Card — a digital ticketing system that replaces physical smart cards with QR-based mobile passes."
+      ],
+      [
+        "How does VPTC work?",
+        "Users generate QR codes on their mobile device, scan at entry/exit points, and top up balance via UPI or cards. Trip history is tracked automatically."
+      ]
+    ],
+    "live": null
+  }
+}
